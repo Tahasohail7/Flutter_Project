@@ -49,7 +49,7 @@ class _TestApiListScreenState extends State<TestApiListScreen> {
       setState(() {
         isLoading = false;
       });
-      print("Failed to load posts");
+      print("Failed load posts");
     }
   }
 
